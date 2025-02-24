@@ -1,20 +1,19 @@
-Welcome to the Study Connect Wiki!
+### ## Welcome to the Study Connect Wiki!
 
 Study Connect is a collaborative platform designed to help students connect, share resources, and study efficiently. This wiki provides all the necessary documentation and guidelines to help you navigate the platform.
 
-Documentation
+## Documentation
 
-Getting Started
+# Getting Started
 
-User Guide
+# User Guide
 
-Collaboration Features
+# Collaboration Features
 
 Study Groups
 
-FAQ
 
-Getting Started
+# Getting Started
 
 Study Connect allows students to find study partners, share notes, and participate in group discussions. To begin:
 
@@ -24,7 +23,7 @@ Create a profile to showcase your subjects of interest.
 
 Join or create a study group based on your course or topic.
 
-User Guide
+# User Guide
 
 This section provides an overview of key features:
 
@@ -36,7 +35,7 @@ Chat & Discussions: Communicate with your peers in real-time.
 
 Task Management: Set study goals and track your progress.
 
-Collaboration Features
+# Collaboration Features
 
 Study Connect provides the following tools to enhance collaboration:
 
@@ -46,7 +45,7 @@ Document Sharing: Easily upload and access shared notes.
 
 Video Sessions: Conduct virtual study sessions with your group.
 
-Study Groups
+# Study Groups
 
 Public groups for general topics.
 
