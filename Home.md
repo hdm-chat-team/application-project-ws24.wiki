@@ -6,6 +6,8 @@ Study Connect is a collaborative platform designed to help students connect, sha
 ![image](https://github.com/user-attachments/assets/e62b29b6-e2b6-4168-958c-ab13410e275b)
 
 
+***
+
 ## Documentation
 
 [Getting Started](hdm.com)
@@ -47,7 +49,6 @@ Private groups for focused discussions.
 Admin tools to manage group members and discussions.
 
 
-***
 ## Architecture Decision Records: 
 * [ADR: TEXT](text.com)
 * [ADR TEXT 2](text.com)
