@@ -21,13 +21,17 @@ and in my way of working
 
 
 ### Biran Arslan: 
-Working on the Study Connect project was an exciting and enriching experience that pushed me to expand my technical and problem-solving abilities. One of the biggest takeaways from this project was learning how to quickly grasp and apply new technologies, such as Tailwind, while also managing workspaces that integrated both frontend and backend development.
+Working on the Study Connect project was an exciting and enriching experience that significantly expanded my technical expertise and problem-solving abilities. One of the most valuable aspects of this project was learning how to quickly grasp and apply new technologies, such as Tailwind, and managing workspaces that seamlessly integrated frontend and backend components. While I primarily focused on frontend development, I gained a deeper understanding of how different parts of a system interact and how important structured workflows are in a development environment.
 
-Problem-solving became a key skill during this project. Instead of feeling overwhelmed by major challenges, I approached them step by step, breaking them down into smaller, manageable parts. This systematic method helped me navigate complex technical issues effectively.
+One of the biggest challenges I encountered was working with new tools and frameworks in a real-world project setting. Rather than just implementing basic UI components, I had to ensure that they were efficient, scalable, and user-friendly. This required me to refine my approach to problem-solving, breaking down complex challenges into smaller, more manageable steps. Instead of viewing obstacles as roadblocks, I learned to analyze them systematically, iterate on solutions, and optimize them progressively.
 
-In terms of development, I primarily worked on the frontend, but I also gained experience handling queries to streamline chat functionalities, ensuring seamless communication within the platform. This allowed me to strengthen my understanding of structured data processing.
+A key aspect of my role involved managing frontend queries, particularly for the chat feature within Study Connect. Ensuring that messages were displayed correctly and that all conversations were seamlessly processed in one place taught me the importance of efficient data handling in frontend development. This experience allowed me to improve my ability to work with structured queries and optimize the way real-time interactions were handled in the application.
 
-Equally important was learning how to communicate effectively within a team. Managing differing perspectives and resolving conflicts in a constructive way helped us maintain a positive and productive workflow. Looking back, this project taught me the value of adaptability, collaboration, and continuous learning skills I will carry forward into future projects.
+Beyond technical skills, this project also helped me grow in terms of team collaboration and communication. Working in a team environment required me to balance different perspectives, contribute to discussions, and actively resolve conflicts in a constructive manner. Learning how to communicate effectively within a development team was just as valuable as mastering technical implementations. I realized that development is not just about writing code but also about aligning with team members, sharing knowledge, and refining ideas together.
+
+Additionally, this project reinforced my ability to adapt quickly to new challenges and technologies. In a fast-paced environment where requirements evolved, I learned how to remain flexible and embrace changes instead of resisting them. This mindset not only helped me during the project but will also benefit me in future endeavors, where technology and best practices are constantly evolving.
+
+Looking back, the Study Connect project was an invaluable opportunity that strengthened my technical, analytical, and collaborative skills. It allowed me to refine my approach to frontend development, gain hands-on experience with real-world problem-solving, and develop a deeper appreciation for effective teamwork. I am excited to take these learnings forward and apply them to future projects, continuously growing as a developer and a team player.
 
 
 ### Sabrina Turni:
