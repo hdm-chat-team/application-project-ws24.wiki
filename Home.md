@@ -29,21 +29,21 @@ Join or create a study group based on your course or topic.
 
 **Dashboard:** View your active study groups and upcoming study sessions.
 
-**Resource Library: **Upload and download study materials.
+**Resource Library:** Upload and download study materials.
 
-Chat & Discussions: Communicate with your peers in real-time.
+**Chat & Discussions:** Communicate with your peers in real-time.
 
-Task Management: Set study goals and track your progress.
+**Task Management:** Set study goals and track your progress.
 
 # Collaboration Features
 
 Study Connect provides the following tools to enhance collaboration:
 
-Live Whiteboard: Work together on problems in real-time.
+**Live Whiteboard:** Work together on problems in real-time.
 
-Document Sharing: Easily upload and access shared notes.
+**Document Sharing:** Easily upload and access shared notes.
 
-Video Sessions: Conduct virtual study sessions with your group.
+**Video Sessions:** Conduct virtual study sessions with your group.
 
 # Study Groups
 
