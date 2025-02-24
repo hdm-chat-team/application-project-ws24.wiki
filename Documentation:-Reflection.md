@@ -32,4 +32,33 @@ Equally important was learning how to communicate effectively within a team. Man
 
 ### Sabrina Turni:
 
+During my time working on the Study Connect chat app, I was responsible exclusively for the backend development. My tasks were quite extensive and covered several areas, many of which were completely new to me. These included authentication, encryption and decryption, as well as implementing both individual and group chats. Additionally, I handled smaller features like displaying profile pictures, which, while seemingly minor, still required careful attention to detail.
+
+One of the biggest challenges I faced was working with a completely new tech stack, which consisted of Hono, Bun, Lucia, React, and TanStack. Since I had never worked with these technologies before, I had to learn a lot on the fly. This experience truly put my existing skills to the test and pushed me to my limits on multiple occasions.
+
+**What I Learned**
+Through this project, I gained a deep understanding of authentication mechanisms, including session management and token-based authentication. I also learned about secure data handling, particularly how to properly encrypt and decrypt sensitive user information to ensure privacy and security.
+
+Additionally, I improved my ability to design and structure backend APIs efficiently, ensuring scalability and maintainability. Working with Lucia for authentication was particularly insightful, as it introduced me to modern authentication solutions that are lightweight yet powerful.
+
+Moreover, implementing real-time chat functionality required me to optimize database interactions and ensure that messages were delivered and stored efficiently. State management was another key area I had to master, as chat applications require precise synchronization to maintain a smooth user experience.
+
+**Where I Still Have Gaps**
+While I made great progress, there are still some areas where I recognize I need to improve:
+
+Advanced security practices: Although I learned a lot about encryption, I want to deepen my knowledge of best practices in securing web applications, such as mitigating common vulnerabilities like XSS, CSRF, and SQL injection.
+Performance optimization: While I managed to build the core functionality, I want to explore how to optimize real-time communication even further to reduce latency and improve scalability.
+Error handling and debugging: I realized that debugging complex authentication flows can be quite challenging. Developing a more structured approach to logging and tracing errors is something I need to refine.
+Pushing Beyond My Comfort Zone
+There were several moments during this project where I had to step out of my comfort zone:
+
+Learning a completely new backend framework (Hono & Bun): Instead of sticking to what I already knew, I embraced the challenge of using a less conventional but highly efficient framework.
+Handling authentication: Security is often intimidating, but I forced myself to deeply understand authentication protocols rather than just implementing them blindly.
+Working with real-time communication: This was my first time dealing with real-time chat features, and I had to ensure messages were reliably sent, received, and stored without errors.
+
+**Final Thoughts**
+Working on Study Connect was an intense but rewarding experience. It challenged me in ways I didn’t expect and significantly broadened my backend development skills. While I still have areas to improve, I now feel more confident in my ability to handle complex backend challenges, implement secure authentication, and work with real-time applications. Most importantly, this project reinforced my belief that stepping outside of my comfort zone is the best way to grow as a developer.
+
+I’m excited to continue improving and applying these skills to future projects, refining both my technical expertise and problem-solving abilities.
+
 ### Maria Alyssa Di Napoli:
