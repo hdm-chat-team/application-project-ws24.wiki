@@ -9,13 +9,13 @@ Study Connect is a collaborative platform designed to help students connect, sha
 
 ## Documentation
 
-[Documentation: Git Workflow](https://github.com/hdm-chat-team/application-project-ws24/wiki/Git-Workflow)
+* [Documentation: Git Workflow](https://github.com/hdm-chat-team/application-project-ws24/wiki/Git-Workflow)
 
-[Documentation: API Endpoints](hdm.com)
+* [Documentation: API Endpoints](hdm.com)
 
-[Documentation: Reflection](https://github.com/hdm-chat-team/application-project-ws24/wiki/Documentation:-Reflection)
+* [Documentation: Reflection](https://github.com/hdm-chat-team/application-project-ws24/wiki/Documentation:-Reflection)
 
 
-## Architecture Decision Records: 
+## Architecture Decision Records
 * [ADR: TEXT](text.com)
 * [ADR TEXT 2](text.com)
