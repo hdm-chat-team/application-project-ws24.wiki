@@ -1,6 +1,20 @@
 # Reflection
 
-### Deniz Gazitepe: 
+### Deniz Gazitepe: (only improved by AI in style, not content)
+
+As the de facto project lead, I had the challenging but rewarding responsibility of designing the project architecture. One of the most enjoyable aspects was implementing real-time messaging features using WebSockets, a technology I had no prior experience with. Additionally, I aspired to learn how to design a local-first application, which this project largely became. This was the most difficult concept for me to grasp, and I continue to refine the synchronization logic as time permits.
+
+This project also deepened my understanding of React more than any of my previous endeavors. I now feel confident in my ability to use React effectively, which I believe will be beneficial for future job opportunities. Furthermore, I had the opportunity to experiment with newer technologies such as Bun and Coolify.
+
+Speaking of Coolify, in my previous projects, CI/CD was either handled through cloud providers like VPS or was not part of the grading criteria. Setting up my own VPS and configuring Coolify to enable features like preview deployments—typically only available through paid services—was particularly exciting. I also enjoyed learning new frontend techniques, such as Tanstack React Query, which allowed me to implement advanced features like optimistic updates and client-side data caching.
+
+Looking back, there are several things I would have done differently. Many team members, including myself, experienced a stressful semester with heavy workloads from other projects and assignments. This made it difficult to allocate sufficient time for our feature-rich app. Additionally, some of the app's concepts, such as the local-first approach and technologies like Tailwind, were challenging for certain team members to grasp. I also struggled to effectively communicate my ideas at times, as the complexity of the project made it difficult to articulate my thoughts clearly. However, I didn’t mind taking on additional responsibilities, as I was also the primary decision-maker.
+
+One aspect I thoroughly enjoyed was code review, which I had not done extensively before. While many industry professionals describe code reviewing as a tedious task, I found it to be a valuable learning experience.
+
+In retrospect, this project has been the most significant growth experience for me so far. It has greatly enhanced my technical skills and confidence, and I am eager to apply these newfound abilities in my upcoming internship starting in April.
+
+Lastly, working with our project advisor was a positive experience. As I was also a teaching assistant this semester, I had numerous opportunities to ask questions and share the knowledge I gained with others.
 
 ### Bastian Seibel:
 
