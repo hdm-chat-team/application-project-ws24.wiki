@@ -70,3 +70,45 @@ Working on Study Connect was an intense but rewarding experience. It challenged 
 I’m excited to continue improving and applying these skills to future projects, refining both my technical expertise and problem-solving abilities.
 
 ### Maria Alyssa Di Napoli:
+
+**Introduction **
+
+Our project, StudyConnect, is a messenger app specifically developed for students to increase communication and organization in their studies. The app enables individual and group chats, file sharing, and push notifications to make student life more productive. The goal was to develop a modern, functional, and user-friendly Progressive Web App (PWA) for iOS, Android, and other devices that is tailored to the needs of students. The project was implemented as part of the Application Project module and presented at Media Night. Currently, users can only log in via GitHub because it was not possible to integrate LDAP for students of the University of Media (HdM) due to time constraints. This LDAP integration would have allowed students to use their existing student IDs, eliminating the need to create a new account.
+
+**My Tasks and Responsibilities**
+
+In this project, I primarily focused on the frontend development and design of the app.
+My specific tasks included:
+* Designing and implementing the user interface: I designed and implemented the entire layout of the app to ensure an intuitive and modern user experience.
+* Development of the header and chat component: This included implementing the header with navigation elements and designing and implementing some features of the chat component.
+* Displaying the profile picture/avatar: I was responsible for implementing the avatar so that the user's profile picture could be displayed in the header.
+* Integration of date chips in the chat: To visually separate messages, I needed to develop a system for displaying date markers.
+* Logout function: I implemented the logout function so that users could easily and reliably log out of the app.
+* Profile dropdown: I implemented the profile dropdown menu, which allows users quick access to their profile data and the logout option.
+* Refinements to the UI: I invested a lot of time in detail improvements to optimize the design and usability. It was important to make the app as responsive as possible.
+* Creation of mockups, posters, and presentations: In addition to the technical implementation, I also created the design concept, designed mockups for the app, and prepared materials for the presentation at Media Night.
+
+**Challenges and Solutions**
+
+* Technical challenges in UI design: Designing a flexible and responsive layout for different screen sizes was challenging. In particular, in the chat components, we had to ensure that messages were displayed cleanly and correctly formatted.→ Solution: By using flexible CSS and Tailwind utilities, we were able to implement a scalable design.
+* Implementation of the login function: Our goal was to offer LDAP authentication for HdM students. However, the integration turned out to be complex and time-consuming, so we ultimately had to limit it to GitHub login.→ Solution: The idea of LDAP authentication remains, and it could still be implemented in the future.
+* Time constraints in implementing date chips: Due to time limitations, I was unable to fully implement the chips for the chats and had to remove them from the project.→ Solution: This could be revisited in the future.
+
+These challenges provided valuable insights into technical decision-making and the balance between functionality and development time.
+
+**What Could Have Gone Better?**
+* More time for the authentication solution: LDAP integration would have been a significant benefit for HdM students. Prioritizing this feature earlier might have made its implementation possible.
+* Better planning of design iterations: Many UI elements were revised multiple times, leading to additional time. If more people had worked on the design from the beginning, it would have saved time as potential issues could have been identified earlier.
+
+Despite these points, we ultimately developed a functional and well-designed app that can serve as a foundation for further development.
+
+**Insights and Learnings**
+
+* Better UI/UX design principles: I learned how important thoughtful user guidance and visual hierarchy are. Designing a user-friendly interface was a central goal that provided me with practical experience.
+* Collaboration with developers: Since I focused on the frontend, close coordination with the backend developers was essential. I learned how to communicate efficiently and plan API integrations correctly.
+* Experience with PWA development: Working with Progressive Web Apps was new to me and provided insight into their advantages and challenges.
+* Presentation and communication: In addition to technical implementation, I learned how important good presentation and visual representation are—whether through mockups, posters, or the actual Media Night presentation.
+
+**Conclusion and Outlook**
+
+Developing StudyConnect was a challenging but very rewarding experience. I was able to significantly improve my skills and gained valuable insights into teamwork and project management. Although not all planned features were implemented, the app provides a solid foundation for future development. The integration of LDAP as a login option would be a sensible enhancement for the future. The core functions were essentially fulfilled, so I am proud of what our team has achieved and look forward to applying what I've learned in future projects.
