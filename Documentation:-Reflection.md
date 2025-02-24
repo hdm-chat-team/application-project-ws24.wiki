@@ -48,12 +48,12 @@ Moreover, implementing real-time chat functionality required me to optimize data
 
 While I made great progress, there are still some areas where I recognize I need to improve:
 
-Advanced security practices: Although I learned a lot about encryption, I want to deepen my knowledge of best practices in securing web applications, such as mitigating common vulnerabilities like XSS, CSRF, and SQL injection.
+**Advanced security practices:** Although I learned a lot about encryption, I want to deepen my knowledge of best practices in securing web applications, such as mitigating common vulnerabilities like XSS, CSRF, and SQL injection.
 Performance optimization: While I managed to build the core functionality, I want to explore how to optimize real-time communication even further to reduce latency and improve scalability.
-Error handling and debugging: I realized that debugging complex authentication flows can be quite challenging. Developing a more structured approach to logging and tracing errors is something I need to refine.
+**Error handling and debugging:** I realized that debugging complex authentication flows can be quite challenging. Developing a more structured approach to logging and tracing errors is something I need to refine.
+
 Pushing Beyond My Comfort Zone
 There were several moments during this project where I had to step out of my comfort zone:
-
 Learning a completely new backend framework (Hono & Bun): Instead of sticking to what I already knew, I embraced the challenge of using a less conventional but highly efficient framework.
 Handling authentication: Security is often intimidating, but I forced myself to deeply understand authentication protocols rather than just implementing them blindly.
 Working with real-time communication: This was my first time dealing with real-time chat features, and I had to ensure messages were reliably sent, received, and stored without errors.
