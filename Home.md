@@ -10,7 +10,7 @@ Study Connect is a collaborative platform designed to help students connect, sha
 
 [Getting Started](hdm.com)
 
-[Documentation: Git Workflow](hdm.com)
+[Documentation: Git Workflow](https://github.com/hdm-chat-team/application-project-ws24/wiki/Git-Workflow)
 
 [Documentation: API Endpoints](hdm.com)
 
