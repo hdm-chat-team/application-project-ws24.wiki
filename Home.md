@@ -13,7 +13,7 @@ Study Connect is a collaborative platform designed to help students connect, sha
 ## Study Groups
 
 
-## # Getting Started
+## Getting Started
 
 Study Connect allows students to find study partners, share notes, and participate in group discussions. To begin:
 
@@ -37,7 +37,7 @@ Join or create a study group based on your course or topic.
 
 # Collaboration Features
 
-Study Connect provides the following tools to enhance collaboration:
+**Study Connect provides the following tools to enhance collaboration:**
 
 **Live Whiteboard:** Work together on problems in real-time.
 
