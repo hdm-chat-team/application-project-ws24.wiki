@@ -10,7 +10,7 @@ As part of our software project, I had the opportunity to get to know many new t
 request reviews, used conventional commits and containerized our project with Docker. Working in this structured environment gave me valuable insights into the processes of professional software development. Through the project, and especially through the code reviews and teamwork, I  learned that it's not just about achieving a goal, but also about how you achieve it.  Instead of just coding away, I have started to consciously think about my approach 
 and consult with my team members before implementing a solution. I learned to ask questions, discuss different approaches and find the best solution together instead of working on a problem in isolation. This exchange has not only helped me to write better code, but also to improve my communication skills and understanding of team dynamics.
 
-**2. where do I still have gaps?**
+**2. Where do I still have gaps?**
 
 For me, the right way to deal with existing solutions and best practices was difficult. Because of all the new Liberias/frameworks and architecture, I tried to solve certain problems myself without considering that there are already existing tools or libraries that are designed to do just that. It was only through feedback from my team members that I realized that there are much easier and more efficient ways to solve these problems by simply using existing solutions instead of reinventing the wheel.
 
