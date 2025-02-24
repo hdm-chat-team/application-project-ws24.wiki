@@ -2,6 +2,10 @@
 
 Study Connect is a collaborative platform designed to help students connect, share resources, and study efficiently. This wiki provides all the necessary documentation and guidelines to help you navigate the platform.
 
+
+![image](https://github.com/user-attachments/assets/e62b29b6-e2b6-4168-958c-ab13410e275b)
+
+
 ## Documentation
 
 [Getting Started](hdm.com)
