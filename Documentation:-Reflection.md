@@ -52,7 +52,8 @@ While I made great progress, there are still some areas where I recognize I need
 **Performance optimization:** While I managed to build the core functionality, I want to explore how to optimize real-time communication even further to reduce latency and improve scalability.
 **Error handling and debugging:** I realized that debugging complex authentication flows can be quite challenging. Developing a more structured approach to logging and tracing errors is something I need to refine.
 
-Pushing Beyond My Comfort Zone
+**Pushing Beyond My Comfort Zone**
+
 There were several moments during this project where I had to step out of my comfort zone:
 Learning a completely new backend framework (Hono & Bun): Instead of sticking to what I already knew, I embraced the challenge of using a less conventional but highly efficient framework.
 Handling authentication: Security is often intimidating, but I forced myself to deeply understand authentication protocols rather than just implementing them blindly.
