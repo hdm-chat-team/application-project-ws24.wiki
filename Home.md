@@ -4,13 +4,13 @@ Study Connect is a collaborative platform designed to help students connect, sha
 
 ## Documentation
 
-### Getting Started
+[Getting Started](hdm.com)
 
-###  User Guide
+[User Guide](hdm.com)
 
-###  Collaboration Features
+[Collaboration Features](hdm.com)
 
-## Study Groups
+Study Groups
 
 
 ## Getting Started
