@@ -27,7 +27,7 @@ Problem-solving became a key skill during this project. Instead of feeling overw
 
 In terms of development, I primarily worked on the frontend, but I also gained experience handling queries to streamline chat functionalities, ensuring seamless communication within the platform. This allowed me to strengthen my understanding of structured data processing.
 
-Equally important was learning how to communicate effectively within a team. Managing differing perspectives and resolving conflicts in a constructive way helped us maintain a positive and productive workflow. Looking back, this project taught me the value of adaptability, collaboration, and continuous learning—skills I will carry forward into future projects.
+Equally important was learning how to communicate effectively within a team. Managing differing perspectives and resolving conflicts in a constructive way helped us maintain a positive and productive workflow. Looking back, this project taught me the value of adaptability, collaboration, and continuous learning skills I will carry forward into future projects.
 
 
 ### Sabrina Turni:
