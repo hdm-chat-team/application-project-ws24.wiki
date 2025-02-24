@@ -16,28 +16,6 @@ Study Connect is a collaborative platform designed to help students connect, sha
 [Documentation: Reflection](https://github.com/hdm-chat-team/application-project-ws24/wiki/Documentation:-Reflection)
 
 
-## User Guide
-
-**This section provides an overview of key features:**
-
-**Dashboard:** View your active study groups and upcoming study sessions.
-
-**Resource Library:** Upload and download study materials.
-
-**Chat & Discussions:** Communicate with your peers in real-time.
-
-**Task Management:** Set study goals and track your progress.
-
-
-# Study Groups
-
-Public groups for general topics.
-
-Private groups for focused discussions.
-
-Admin tools to manage group members and discussions.
-
-
 ## Architecture Decision Records: 
 * [ADR: TEXT](text.com)
 * [ADR TEXT 2](text.com)
