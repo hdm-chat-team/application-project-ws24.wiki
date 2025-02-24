@@ -9,22 +9,12 @@ Study Connect is a collaborative platform designed to help students connect, sha
 
 ## Documentation
 
-[Getting Started](hdm.com)
-
 [Documentation: Git Workflow](https://github.com/hdm-chat-team/application-project-ws24/wiki/Git-Workflow)
 
 [Documentation: API Endpoints](hdm.com)
 
 [Documentation: Reflection](https://github.com/hdm-chat-team/application-project-ws24/wiki/Documentation:-Reflection)
 
-
-## Getting Started
-
-Study Connect allows students to find study partners, share notes, and participate in group discussions. To begin:
-
-Sign up with your Github Account.
-
-Join or create a study group based on your course or topic.
 
 ## User Guide
 
