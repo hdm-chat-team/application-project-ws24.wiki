@@ -8,6 +8,9 @@ The frontend is implemented as a Single Page Application (SPA) using [Vite](http
 1. **React Framework:**
    - The frontend is built using React, which provides a component-based architecture for building user interfaces.
    - Example component: `app/frontend/src/components/ui/sidebar.tsx` defines a sidebar component using React.
+2. **Component library**
+   - The base components for out UI are derived from  shadcn/ui to keep usability and accesibility while having full control over our design system.
+
 
 2. **Routing:**
    - The application uses [Tanstack Router](https://tanstack.com/router/) for managing SPA routes.
