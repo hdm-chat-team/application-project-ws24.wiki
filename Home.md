@@ -6,7 +6,6 @@ Study Connect is a collaborative platform designed to help students connect, sha
 ![image](https://github.com/user-attachments/assets/e62b29b6-e2b6-4168-958c-ab13410e275b)
 
 
-***
 
 ## Documentation
 
