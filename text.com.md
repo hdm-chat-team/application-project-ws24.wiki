@@ -7,26 +7,45 @@ Components:
 ## API Routes:
 The API routes are defined in app/backend/api/app.ts. Each route is associated with a specific endpoint for handling various functionalities such as authentication, chat, messages, sockets, uploads, and user management.
 
-### GET     /api/auth/
 ### GET     /api/auth/github/
-### GET     /api/
+initiates the OAuth 2.0 flow with github
+### GET     /api/auth/github/callback
+handles the user insertion and session creation once the user has given our app access to their user data
 ### GET     /api/auth/
-### GET     /api/user/
-### POST    /api/user/
-### DELETE  /api/user/contacts/:
-### PUT     /api/user/
-### DELETE  /api/user/profile/
-### GET     /api/
-### GET     /api/user/
-### GET     /api/user/username/:
-### GET     /api/user/
-### POST    /api/chat/
-### DELETE  /api/chat/
-### POST    /api/chat/
-### POST    /api/chat/
-### PUT     /api/chat/:
-### DELETE  /api/chat/:
-### POST    /api/
+Authenticates the current user and retrieves their user data
+### GET     /api/auth/signout/
+signs out the user by invalidating their session
+### GET     /api/user/contacts
+retrieves a users contacts
+### POST    /api/user/contacts
+creates a new contact
+### DELETE  /api/user/contacts/:id
+deletes a specific contact by the contacts id
+### PUT     /api/user/profile
+updates the user profile, mainly displayName
+### DELETE  /api/user/profile/avatar
+deletes a users avatar
+### GET     /api/user
+retrieves the current user data if authenticated. Can be used to check authentications state without throwing errors
+### GET     /api/user/chats
+retrieves a users chats
+### GET     /api/user/username/:username
+retrieves a specific user by their unique username
+### GET     /api/user/search
+searches a user by username or email
+### POST    /api/chat/membership
+adds a membership to a group chat
+### DELETE  /api/chat/membership
+removes a member from a group chat
+### POST    /api/chat/direct
+creates a new direct chat
+### POST    /api/chat/group
+creates a new group chat
+### PUT     /api/chat/:id
+updates a chats name
+### DELETE  /api/chat/:id
+deletes a chat
+### POST    /api/message
 ### GET     /api
 
 ## Socket Integration:
