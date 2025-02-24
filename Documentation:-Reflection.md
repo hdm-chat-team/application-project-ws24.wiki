@@ -73,7 +73,7 @@ I’m excited to continue improving and applying these skills to future projects
 
 **Introduction**
 
-Our project, StudyConnect, is a messenger app specifically developed for students to increase communication and organization in their studies. The app enables individual and group chats, file sharing, and push notifications to make student life more productive. The goal was to develop a modern, functional, and user-friendly Progressive Web App (PWA) for iOS, Android, and other devices that is tailored to the needs of students. The project was implemented as part of the Application Project module and presented at Media Night. Currently, users can only log in via GitHub because it was not possible to integrate LDAP for students of the University of Media (HdM) due to time constraints. This LDAP integration would have allowed students to use their existing student IDs, eliminating the need to create a new account.
+Our project, StudyConnect, is a messenger app specifically developed for students to increase communication and organization in their studies. The app enables individual and group chats and file sharing to make student life more productive. The goal was to develop a modern, functional, and user-friendly Progressive Web App (PWA) for iOS, Android, and other devices that is tailored to the needs of students. The project was implemented as part of the Application Project module and presented at Media Night. Currently, users can only log in via GitHub because it was not possible to integrate LDAP for students of the University of Media (HdM) due to time constraints. This LDAP integration would have allowed students to use their existing student IDs, eliminating the need to create a new account.
 
 **My Tasks and Responsibilities**
 
