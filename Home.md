@@ -21,9 +21,7 @@ Study Groups
 
 Study Connect allows students to find study partners, share notes, and participate in group discussions. To begin:
 
-Sign up with your student email.
-
-Create a profile to showcase your subjects of interest.
+Sign up with your Github Account.
 
 Join or create a study group based on your course or topic.
 
@@ -39,15 +37,7 @@ Join or create a study group based on your course or topic.
 
 **Task Management:** Set study goals and track your progress.
 
-# Collaboration Features
 
-**Study Connect provides the following tools to enhance collaboration:**
-
-**Live Whiteboard:** Work together on problems in real-time.
-
-**Document Sharing:** Easily upload and access shared notes.
-
-**Video Sessions:** Conduct virtual study sessions with your group.
 
 # Study Groups
 
