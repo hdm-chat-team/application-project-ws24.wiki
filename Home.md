@@ -17,5 +17,5 @@ Study Connect is a collaborative platform designed to help students connect, sha
 
 
 ## Architecture Decision Records
-* [ADR: TEXT](text.com)
-* [ADR TEXT 2](text.com)
+* [ADR: Backend](text.com)
+* [ADR: Frontend](text.com)
