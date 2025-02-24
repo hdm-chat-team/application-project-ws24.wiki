@@ -49,7 +49,7 @@ Moreover, implementing real-time chat functionality required me to optimize data
 While I made great progress, there are still some areas where I recognize I need to improve:
 
 **Advanced security practices:** Although I learned a lot about encryption, I want to deepen my knowledge of best practices in securing web applications, such as mitigating common vulnerabilities like XSS, CSRF, and SQL injection.
-Performance optimization: While I managed to build the core functionality, I want to explore how to optimize real-time communication even further to reduce latency and improve scalability.
+**Performance optimization:** While I managed to build the core functionality, I want to explore how to optimize real-time communication even further to reduce latency and improve scalability.
 **Error handling and debugging:** I realized that debugging complex authentication flows can be quite challenging. Developing a more structured approach to logging and tracing errors is something I need to refine.
 
 Pushing Beyond My Comfort Zone
